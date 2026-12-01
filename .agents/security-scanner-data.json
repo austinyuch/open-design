@@ -21,9 +21,9 @@
     "semantic_algorithm": "python-ast-canonical-v1",
     "semantic_sha256": "2bddeeb2f4dfd946cbb2504b6c06e7d87103bb4bf3306ad83cf782731f137d8e",
     "release": {
-      "tag": "v3.0.10-security-data-contract",
-      "commit": "d20bd21cdec56c674e2f44060bfdc9e3e607efcb",
-      "manifest_sha256": "bca036e55f4d3abb22f61069e7a858fc49f7866a85f74acf6b7dfc6d7f367ceb",
+      "tag": "v3.0.11-security-data-contract",
+      "commit": "146835a208bbde281daa8c8a54a86ff1c9572192",
+      "manifest_sha256": "4ec9fc11a2db678dc1e8a8e5767c4e45c174832f0b15e1c161c4e14722351c5d",
       "sources": {
         "security_data_adapter.py": {
           "git_blob_sha1": "2041bebbfaad90246d35d78761a2762dea70fc3a",
